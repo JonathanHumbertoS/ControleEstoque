@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36414.22 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ControleEstoque", "ControleEstoque\ControleEstoque.csproj", "{610E6E38-097E-4289-9677-D7833F88DE98}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ControleEstoque.UI", "ControleEstoque.UI\ControleEstoque.UI.csproj", "{517487C5-6F1E-4FD0-AEDD-E7D22C3FE681}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{610E6E38-097E-4289-9677-D7833F88DE98}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{610E6E38-097E-4289-9677-D7833F88DE98}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{610E6E38-097E-4289-9677-D7833F88DE98}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{610E6E38-097E-4289-9677-D7833F88DE98}.Release|Any CPU.Build.0 = Release|Any CPU
+		{517487C5-6F1E-4FD0-AEDD-E7D22C3FE681}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{517487C5-6F1E-4FD0-AEDD-E7D22C3FE681}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{517487C5-6F1E-4FD0-AEDD-E7D22C3FE681}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{517487C5-6F1E-4FD0-AEDD-E7D22C3FE681}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {1313D738-C981-456F-9CD8-CA5819492269}
+	EndGlobalSection
+EndGlobal
